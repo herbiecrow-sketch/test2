@@ -4,7 +4,7 @@ const URL     = 'https://doodlecube.io';
 const input = document.getElementById('userInput');
 let triggered = false;
 
-input.addEventListener('keydown', (e) => {
+input.addEventListener('keyup', (e) => {
   if (triggered) return;
   if (e.key === 'Enter' && input.value === TRIGGER) {
     triggered = true;
